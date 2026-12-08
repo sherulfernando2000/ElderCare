@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: eldercare-config
+  namespace: default
+  labels:
+    app: eldercare-backend
+data:
+  DB_URL:       "jdbc:postgresql://postgres-service:5432/eldercare"
+  DB_USER:      "eldercare"
+  LOAD_ENABLED: "true"
+  SPRING_PROFILES_ACTIVE: "default"
